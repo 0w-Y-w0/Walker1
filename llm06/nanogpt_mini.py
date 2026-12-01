@@ -30,7 +30,7 @@ n_head = 4             # 注意力头数
 n_layer = 4            # Transformer 层数
 dropout = 0.0
 
-torch.manual_seed(1337)
+torch.manual_seed(482)   # 课程统一种子(与 lab01~bdml3 各章一致)
 
 # ---------- 1) 语料与字符级 tokenizer ----------
 with open("input.txt", "r", encoding="utf-8") as f:
